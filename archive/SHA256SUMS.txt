@@ -1,0 +1,3 @@
+4cd7dd89f591a7ce3485db4a1ec013ff9f288d93ab0f0eabe306e5b8d140363c  TAK-literature-review-execution.zip
+5ec5c3cc821e85fde40444a2160d4f14ad07ba396870c46cb915bcc639536377  tak-direction-drafts-v0.2.zip
+7f2fe2dba3f987ca3a53620a9302d90ff7cb0919b5d711c7c546df026dc10f76  tak-research-v1.2.0-sources.zip
